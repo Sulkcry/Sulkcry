@@ -36,7 +36,14 @@ Sou estudante e desenvolvedor independente. Trabalho principalmente com JavaScri
 ### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,lua,html,css,linux,git,github" alt="JavaScript, Node.js, Lua, HTML, CSS, Linux, Git e GitHub" />
+  <a href="https://github.com/tc39/ecma262" title="JavaScript: especificação ECMAScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" /></a>
+  <a href="https://github.com/nodejs/node" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js" /></a>
+  <a href="https://github.com/lua/lua" title="Lua"><img src="https://skillicons.dev/icons?i=lua" height="48" alt="Lua" /></a>
+  <a href="https://github.com/whatwg/html" title="HTML Standard"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML" /></a>
+  <a href="https://github.com/w3c/csswg-drafts" title="CSS Working Group drafts"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS" /></a>
+  <a href="https://github.com/torvalds/linux" title="Linux kernel"><img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" /></a>
+  <a href="https://github.com/git/git" title="Git"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" /></a>
+  <a href="https://github.com/github" title="GitHub"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" /></a>
 </p>
 
 **Bibliotecas e serviços:** Discord.js · REST APIs · Supabase · SearXNG · OpenSERP · APIs de IA
