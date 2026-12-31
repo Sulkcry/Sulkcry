@@ -5,6 +5,8 @@
 </p>
 
 <p align="center">
+  <img src="assets/purple-flame.svg" alt="Chama roxa animada" width="34" height="40" />
+  <br />
   <img src="assets/zkxdev-logo.svg" alt="ZkxDev" width="220" />
 </p>
 
@@ -16,9 +18,9 @@
       </a>
     </td>
     <td align="left" valign="middle">
-      <kbd>💬 eu sou tipo esses gatinhos kk</kbd>
+      <kbd>💬 Eu sou tipo esse gatinho kkk</kbd>
       <br />
-      <sub>← eu no meu habitat natural</sub>
+      <sub>← meu modo padrão programando</sub>
     </td>
   </tr>
 </table>
