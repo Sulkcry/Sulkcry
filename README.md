@@ -38,8 +38,8 @@ Aprendo construindo. Testo, quebro, conserto e sigo.
 ### GitHub
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Sulkcry&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c5a3ff&icon_color=d6ad60&text_color=c9d1d9" alt="Estatísticas do GitHub" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sulkcry&layout=compact&hide_border=true&bg_color=0d1117&title_color=c5a3ff&text_color=c9d1d9" alt="Linguagens mais usadas" />
+  <img height="155" src="https://github-stats-extended.vercel.app/api?username=Sulkcry&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c5a3ff&icon_color=d6ad60&text_color=c9d1d9" alt="Estatísticas do GitHub" />
+  <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sulkcry&layout=compact&hide_border=true&bg_color=0d1117&title_color=c5a3ff&text_color=c9d1d9" alt="Linguagens mais usadas" />
 </p>
 
 ---
