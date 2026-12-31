@@ -1,10 +1,6 @@
 <!-- ZkxDev | profile README -->
 
 <p align="center">
-  <img src="assets/profile-banner.jpg" alt="Noite de programação com um gato diante da lua, em tons escuros, violetas e dourados" width="100%" />
-</p>
-
-<p align="center">
   <img src="assets/purple-flame.svg" alt="Chama roxa animada" width="34" height="40" />
   <br />
   <img src="assets/zkxdev-logo.svg" alt="ZkxDev" width="220" />
