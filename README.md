@@ -1,61 +1,49 @@
-<!-- ZkxDev | GitHub profile README -->
+<!-- ZkxDev | profile README -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=C5A3FF&center=true&vCenter=true&width=520&lines=ZkxDev;JavaScript+%2F+Node.js+%2F+Lua;Building%2C+testing+and+learning." alt="ZkxDev" />
+  <img src="assets/profile-banner.jpg" alt="Ambiente de programação noturno com uma silhueta de gato, lua dourada e detalhes violetas" width="100%" />
 </p>
 
+<h1 align="center">ZkxDev</h1>
+
 <p align="center">
-  <a href="https://zkx.dev">zkx.dev</a>
-  ·
-  <a href="https://github.com/Sulkcry">GitHub</a>
+  <strong>JavaScript · Node.js · Lua · Linux</strong>
+  <br />
+  <a href="https://zkx.dev">zkx.dev</a> · <a href="https://github.com/Sulkcry">GitHub</a>
 </p>
 
 ---
 
-### whoami
+### Sobre
 
-Sou estudante e desenvolvedor independente. Gosto de programação, sistemas, automação e de entender como as coisas funcionam por baixo da interface.
+Estudante e desenvolvedor independente. Meu foco é JavaScript e Node.js: gosto de criar bots, APIs, automações e ferramentas próprias. Também trabalho com Lua, interfaces web e Linux.
 
-Meu foco está em JavaScript, Node.js, Lua e Linux. Aprendo colocando a mão no código: testo ideias, monto ferramentas, integro serviços e vou ajustando até funcionar.
+Aprendo construindo. Testo, quebro, conserto e sigo.
 
 ### Stack
 
-**Linguagens**
-
 <p>
-  <img src="https://skillicons.dev/icons?i=js,lua,html,css" alt="JavaScript, Lua, HTML e CSS" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,npm,lua,html,css,linux,bash,git,github" alt="JavaScript, Node.js, npm, Lua, HTML, CSS, Linux, Bash, Git e GitHub" />
 </p>
 
-**Ambiente e ferramentas**
+**Também uso:** Discord.js · REST APIs · Supabase · SearXNG · OpenSERP · ONNX Runtime
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,npm,git,github,linux,bash" alt="Node.js, npm, Git, GitHub, Linux e Bash" />
-</p>
+### Projetos
 
-**APIs, integrações e IA**
-
-- Discord.js e APIs REST
-- Supabase
-- SearXNG e OpenSERP
-- NVIDIA, Groq e Cloudflare Workers AI
-- ONNX Runtime
-
-### O que venho desenvolvendo
-
-- **Bots para Discord:** comandos, conversação, integrações e funcionalidades próprias.
-- **Aplicações para webOS:** interfaces em HTML, CSS e JavaScript adaptadas à navegação por controle remoto.
-- **APIs e serviços:** integração entre plataformas, consultas e serviços de backend.
-- **IA local:** experimentos com modelos e execução usando ONNX Runtime.
+- **Bots para Discord:** comandos, conversação, memória e integrações.
+- **WebOS:** aplicações web feitas para funcionar com controle remoto.
+- **APIs e automação:** serviços, consultas e integração entre plataformas.
+- **IA:** experimentos com provedores de modelos e execução local com ONNX.
 
 ### GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sulkcry&show_icons=true&theme=transparent&hide_border=true&title_color=C5A3FF&icon_color=C5A3FF&text_color=AAAAAA" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sulkcry&layout=compact&theme=transparent&hide_border=true&title_color=C5A3FF&text_color=AAAAAA" alt="Linguagens mais usadas" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Sulkcry&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c5a3ff&icon_color=d6ad60&text_color=c9d1d9" alt="Estatísticas do GitHub" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sulkcry&layout=compact&hide_border=true&bg_color=0d1117&title_color=c5a3ff&text_color=c9d1d9" alt="Linguagens mais usadas" />
 </p>
 
 ---
 
 <p align="center">
-  <sub>ZkxDev · zkx.dev</sub>
+  <sub>ZkxDev · <a href="https://zkx.dev">zkx.dev</a></sub>
 </p>
