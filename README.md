@@ -8,6 +8,21 @@
   <img src="assets/zkxdev-logo.svg" alt="ZkxDev" width="220" />
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="112">
+      <a href="https://giphy.com/gifs/cat-kitten-computer-3oKIPnAiaMCws8nOsE">
+        <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="104" alt="Gatinho programando" />
+      </a>
+    </td>
+    <td align="left" valign="middle">
+      <kbd>💬 eu sou tipo esses gatinhos kk</kbd>
+      <br />
+      <sub>← eu no meu habitat natural</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <strong>JavaScript & Node.js</strong> · Lua · Linux
   <br />
