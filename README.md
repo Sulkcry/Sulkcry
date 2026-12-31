@@ -26,7 +26,7 @@
   <br />
   Bots para Discord · Sites · APIs · Integrações com IA
   <br /><br />
-  <a href="https://zkx.dev">zkx.dev</a> · <a href="https://github.com/Sulkcry">GitHub</a>
+  <a href="https://is.gd/zkxdev">is.gd/zkxdev</a> · <a href="https://github.com/Sulkcry">GitHub</a>
 </p>
 
 ---
@@ -62,5 +62,5 @@ Sou estudante e desenvolvedor independente. Trabalho principalmente com JavaScri
 ---
 
 <p align="center">
-  <sub><a href="https://zkx.dev">zkx.dev</a> · ZkxDev</sub>
+  <sub><a href="https://is.gd/zkxdev">is.gd/zkxdev</a> · ZkxDev</sub>
 </p>
