@@ -1,10 +1,8 @@
 <!-- ZkxDev | profile README -->
 
-<h1 align="center">
-  <img src="assets/purple-flame.svg" alt="" width="24" height="29" />
-  <br />
-  ZkxDev
-</h1>
+<p align="center">
+  <img src="assets/zkxdev-logo.svg" alt="# ZkxDev" width="270" />
+</p>
 
 <table align="center">
   <tr>
