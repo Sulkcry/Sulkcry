@@ -4,7 +4,9 @@
   <img src="assets/profile-banner.jpg" alt="Noite de programação com um gato diante da lua, em tons escuros, violetas e dourados" width="100%" />
 </p>
 
-<h1 align="center">ZkxDev</h1>
+<p align="center">
+  <img src="assets/zkxdev-logo.svg" alt="ZkxDev" width="220" />
+</p>
 
 <p align="center">
   <strong>JavaScript & Node.js</strong> · Lua · Linux
