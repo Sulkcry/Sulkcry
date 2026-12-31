@@ -1,10 +1,10 @@
 <!-- ZkxDev | profile README -->
 
-<p align="center">
-  <img src="assets/purple-flame.svg" alt="Chama roxa animada" width="34" height="40" />
+<h1 align="center">
+  <img src="assets/purple-flame.svg" alt="" width="30" height="36" />
   <br />
-  <img src="assets/zkxdev-logo.svg" alt="ZkxDev" width="220" />
-</p>
+  ZkxDev
+</h1>
 
 <table align="center">
   <tr>
